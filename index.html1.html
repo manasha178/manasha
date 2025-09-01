@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI in Cybersecurity</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fa;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            margin: 20px 0;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1558b0;
+        }
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AI in Cybersecurity</h1>
+    <p>Enhancing Threat Detection and Prevention with Artificial Intelligence</p>
+</header>
+
+<section class="card">
+    <h2>What is AI in Cybersecurity?</h2>
+    <p>
+        Artificial Intelligence (AI) is revolutionizing the cybersecurity industry by automating threat detection, improving
+        response times, and analyzing vast amounts of data to identify patterns and potential risks.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Applications of AI in Cybersecurity</h2>
+    <ul>
+        <li>Real-time threat detection</li>
+        <li>Phishing attack prevention</li>
+        <li>Behavioral analytics for anomaly detection</li>
+        <li>Automated incident response</li>
+        <li>Malware classification and analysis</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Simulate AI Threat Detection</h2>
+    <p>Click the button below to simulate an AI scanning a system for threats:</p>
+    <button onclick="simulateScan()">Run AI Scan</button>
+    <div class="result" id="scanResult"></div>
+</section>
+
+<script>
+    function simulateScan() {
+        const threats = ["No threats detected.", "Phishing link found!", "Malware activity detected!", "Suspicious login detected!", "Ransomware signature found!"];
+        const randomIndex = Math.floor(Math.random() * threats.length);
+        const result = threats[randomIndex];
+
+        const resultElement = document.getElementById("scanResult");
+        resultElement.textContent = "AI Scan Result: " + result;
+        resultElement.style.color = (randomIndex === 0) ? "green" : "red";
+    }
+</script>
+
+</body>
+</html>
