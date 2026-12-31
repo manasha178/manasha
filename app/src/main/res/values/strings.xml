@@ -36,4 +36,14 @@
     <string name="toast_nav_practice">Practice tab selected</string>
     <string name="toast_nav_saved">Saved tab selected</string>
     <string name="toast_nav_profile">Profile tab selected</string>
+    <string name="profile_title">Student Profile</string>
+    <string name="student_name">Plotiva Learner</string>
+    <string name="student_level">Intermediate Writer</string>
+    <string name="learning_progress_title">Learning Progress</string>
+    <string name="overall_progress_label">Overall Completion: 68%</string>
+    <string name="progress_story">Story Writing — 75%</string>
+    <string name="progress_vocabulary">Vocabulary — 60%</string>
+    <string name="progress_grammar">Grammar — 70%</string>
+    <string name="progress_communication">Communication — 65%</string>
+    <string name="btn_back_home">Back to Home</string>
 </resources>
