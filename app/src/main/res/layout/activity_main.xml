@@ -56,12 +56,110 @@
                     android:textSize="14sp" />
             </LinearLayout>
 
+            <!-- Search Bar -->
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="@string/search_hint"
+                app:boxBackgroundColor="@color/white"
+                app:boxCornerRadiusBottomEnd="16dp"
+                app:boxCornerRadiusBottomStart="16dp"
+                app:boxCornerRadiusTopEnd="16dp"
+                app:boxCornerRadiusTopStart="16dp"
+                app:boxStrokeColor="@color/purple_primary"
+                app:startIconDrawable="@drawable/ic_explore"
+                app:startIconTint="@color/purple_primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Categories -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="@string/categories_title"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:scrollbars="none">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chip_group_categories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:singleLine="true">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_adventure"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_adventure"
+                        android:textColor="@color/purple_dark"
+                        app:chipBackgroundColor="@color/purple_light" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_friendship"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_friendship"
+                        android:textColor="@color/pink_accent"
+                        app:chipBackgroundColor="@color/pink_soft" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_mystery"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_mystery"
+                        android:textColor="@color/purple_dark"
+                        app:chipBackgroundColor="@color/purple_light" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_fantasy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_fantasy"
+                        android:textColor="@color/pink_accent"
+                        app:chipBackgroundColor="@color/pink_soft" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_motivation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_motivation"
+                        android:textColor="@color/purple_dark"
+                        app:chipBackgroundColor="@color/purple_light" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_real_life"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cat_real_life"
+                        android:textColor="@color/pink_accent"
+                        app:chipBackgroundColor="@color/pink_soft" />
+
+                </com.google.android.material.chip.ChipGroup>
+            </HorizontalScrollView>
+
             <!-- Home Options -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_story_writing"
                 android:layout_width="match_parent"
                 android:layout_height="60dp"
-                android:layout_marginTop="28dp"
+                android:layout_marginTop="20dp"
                 android:text="@string/btn_story_writing"
                 android:textColor="@color/white"
                 android:textSize="16sp"
