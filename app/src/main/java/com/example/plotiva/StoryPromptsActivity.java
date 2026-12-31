@@ -12,6 +12,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.button.MaterialButton;
 
 import java.util.List;
+import java.util.Random;
 
 public class StoryPromptsActivity extends AppCompatActivity {
 
@@ -42,6 +43,16 @@ public class StoryPromptsActivity extends AppCompatActivity {
 
             container.addView(item);
         }
+
+        MaterialButton randomButton = findViewById(R.id.btn_random_prompt);
+        randomButton.setOnClickListener(v -> {
+            StoryPrompt randomPrompt = prompts.get(new Random().nextInt(prompts.size()));
+            Intent intent = new Intent(StoryPromptsActivity.this, StoryExampleActivity.class);
+            intent.putExtra("title", randomPrompt.title);
+            intent.putExtra("category", randomPrompt.category);
+            intent.putExtra("example", randomPrompt.exampleStory);
+            startActivity(intent);
+        });
 
         MaterialButton openEditorButton = findViewById(R.id.btn_open_editor);
         openEditorButton.setOnClickListener(v ->

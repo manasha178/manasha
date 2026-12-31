@@ -65,4 +65,10 @@
     <string name="btn_clear_story">Clear</string>
     <string name="toast_story_saved">Story saved!</string>
     <string name="toast_story_empty">Please write something first</string>
+    <string name="btn_random_prompt">Random Prompt</string>
+    <string name="saved_stories_title">Saved Stories</string>
+    <string name="saved_stories_empty">No saved stories yet. Start writing in Story Editor!</string>
+    <string name="btn_edit_story">Edit</string>
+    <string name="btn_delete_story">Delete</string>
+    <string name="toast_story_deleted">Story deleted</string>
 </resources>
