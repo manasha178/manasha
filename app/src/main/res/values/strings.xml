@@ -27,4 +27,13 @@
     <string name="toast_vocabulary">Opening Vocabulary...</string>
     <string name="toast_grammar">Opening Grammar...</string>
     <string name="toast_communication">Opening Communication...</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+    <string name="toast_nav_explore">Explore tab selected</string>
+    <string name="toast_nav_practice">Practice tab selected</string>
+    <string name="toast_nav_saved">Saved tab selected</string>
+    <string name="toast_nav_profile">Profile tab selected</string>
 </resources>

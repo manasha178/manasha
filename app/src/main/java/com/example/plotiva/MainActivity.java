@@ -5,6 +5,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.button.MaterialButton;
 
 public class MainActivity extends AppCompatActivity {
@@ -31,5 +32,27 @@ public class MainActivity extends AppCompatActivity {
         communicationButton.setOnClickListener(v ->
                 Toast.makeText(this, R.string.toast_communication, Toast.LENGTH_SHORT).show()
         );
+
+        BottomNavigationView bottomNav = findViewById(R.id.bottom_navigation);
+        bottomNav.setSelectedItemId(R.id.nav_home);
+        bottomNav.setOnItemSelectedListener(item -> {
+            int itemId = item.getItemId();
+            if (itemId == R.id.nav_home) {
+                return true;
+            } else if (itemId == R.id.nav_explore) {
+                Toast.makeText(this, R.string.toast_nav_explore, Toast.LENGTH_SHORT).show();
+                return true;
+            } else if (itemId == R.id.nav_practice) {
+                Toast.makeText(this, R.string.toast_nav_practice, Toast.LENGTH_SHORT).show();
+                return true;
+            } else if (itemId == R.id.nav_saved) {
+                Toast.makeText(this, R.string.toast_nav_saved, Toast.LENGTH_SHORT).show();
+                return true;
+            } else if (itemId == R.id.nav_profile) {
+                Toast.makeText(this, R.string.toast_nav_profile, Toast.LENGTH_SHORT).show();
+                return true;
+            }
+            return false;
+        });
     }
 }
