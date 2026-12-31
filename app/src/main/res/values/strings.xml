@@ -1,6 +1,12 @@
 <resources>
     <string name="app_name">Plotiva</string>
-    <string name="app_subtitle">Welcome to Plotiva</string>
-    <string name="btn_get_started">Get Started</string>
-    <string name="welcome_toast">Plotiva is ready!</string>
+    <string name="app_subtitle">Organize ideas, stories, and plots simply.</string>
+    <string name="btn_create">Create New</string>
+    <string name="btn_explore">Explore Ideas</string>
+    <string name="btn_saved">Saved</string>
+    <string name="btn_settings">Settings</string>
+    <string name="toast_create">Opening Create New...</string>
+    <string name="toast_explore">Opening Explore Ideas...</string>
+    <string name="toast_saved">Opening Saved items...</string>
+    <string name="toast_settings">Opening Settings...</string>
 </resources>
