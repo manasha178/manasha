@@ -2,6 +2,11 @@
     <string name="app_name">Plotiva</string>
     <string name="splash_tagline">Imagine. Write. Speak. Grow.</string>
     <string name="app_subtitle">Organize ideas, stories, and plots simply.</string>
+    <string name="welcome_heading">Welcome to Plotiva</string>
+    <string name="welcome_description">Turn your thoughts into stories, scripts, and ideas effortlessly.</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_login">Login</string>
+    <string name="toast_login">Opening Login...</string>
     <string name="btn_create">Create New</string>
     <string name="btn_explore">Explore Ideas</string>
     <string name="btn_saved">Saved</string>
