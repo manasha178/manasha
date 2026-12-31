@@ -74,7 +74,7 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, R.string.toast_nav_explore, Toast.LENGTH_SHORT).show();
                 return true;
             } else if (itemId == R.id.nav_practice) {
-                Toast.makeText(this, R.string.toast_nav_practice, Toast.LENGTH_SHORT).show();
+                startActivity(new Intent(MainActivity.this, QuizActivity.class));
                 return true;
             } else if (itemId == R.id.nav_saved) {
                 startActivity(new Intent(MainActivity.this, SavedStoriesActivity.class));
