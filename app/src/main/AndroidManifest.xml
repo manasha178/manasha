@@ -53,6 +53,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".GrammarActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
 

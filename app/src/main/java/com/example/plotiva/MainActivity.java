@@ -58,7 +58,7 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(MainActivity.this, VocabularyActivity.class))
         );
         grammarButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_grammar, Toast.LENGTH_SHORT).show()
+                startActivity(new Intent(MainActivity.this, GrammarActivity.class))
         );
         communicationButton.setOnClickListener(v ->
                 Toast.makeText(this, R.string.toast_communication, Toast.LENGTH_SHORT).show()
