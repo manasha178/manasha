@@ -54,4 +54,15 @@
     <string name="cat_fantasy">Fantasy</string>
     <string name="cat_motivation">Motivation</string>
     <string name="cat_real_life">Real-Life</string>
+    <string name="prompts_title">50 Story Prompts</string>
+    <string name="prompts_subtitle">Tap any topic to read an example story</string>
+    <string name="example_story_heading">Example Story</string>
+    <string name="btn_write_story">Write Your Story</string>
+    <string name="editor_title">Story Editor</string>
+    <string name="editor_hint_title">Story Title</string>
+    <string name="editor_hint_body">Start writing your story here...</string>
+    <string name="btn_save_story">Save Story</string>
+    <string name="btn_clear_story">Clear</string>
+    <string name="toast_story_saved">Story saved!</string>
+    <string name="toast_story_empty">Please write something first</string>
 </resources>
