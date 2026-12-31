@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Plotiva</string>
+    <string name="app_subtitle">Welcome to Plotiva</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="welcome_toast">Plotiva is ready!</string>
+</resources>
