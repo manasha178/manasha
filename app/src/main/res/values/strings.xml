@@ -7,6 +7,17 @@
     <string name="btn_get_started">Get Started</string>
     <string name="btn_login">Login</string>
     <string name="toast_login">Opening Login...</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue to Plotiva</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join Plotiva and start creating</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_register">Create Account</string>
+    <string name="link_go_register">Don\'t have an account? Register</string>
+    <string name="link_go_login">Already have an account? Login</string>
+    <string name="error_required">Please fill in all fields</string>
     <string name="btn_create">Create New</string>
     <string name="btn_explore">Explore Ideas</string>
     <string name="btn_saved">Saved</string>

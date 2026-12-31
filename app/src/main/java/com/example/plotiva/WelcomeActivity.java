@@ -24,7 +24,7 @@ public class WelcomeActivity extends AppCompatActivity {
         });
 
         loginButton.setOnClickListener(v ->
-                Toast.makeText(WelcomeActivity.this, R.string.toast_login, Toast.LENGTH_SHORT).show()
+                startActivity(new Intent(WelcomeActivity.this, LoginActivity.class))
         );
     }
 }
