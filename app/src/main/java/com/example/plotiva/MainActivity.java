@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
         MaterialButton communicationButton = findViewById(R.id.btn_communication);
 
         storyWritingButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_story_writing, Toast.LENGTH_SHORT).show()
+                startActivity(new Intent(MainActivity.this, StoryPromptsActivity.class))
         );
         vocabularyButton.setOnClickListener(v ->
                 Toast.makeText(this, R.string.toast_vocabulary, Toast.LENGTH_SHORT).show()

@@ -33,6 +33,18 @@
             android:exported="false" />
 
         <activity
+            android:name=".StoryPromptsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".StoryExampleActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".StoryEditorActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
 
