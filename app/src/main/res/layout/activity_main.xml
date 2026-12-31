@@ -42,19 +42,19 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="@string/app_subtitle"
+                android:text="@string/home_subtitle"
                 android:textAlignment="center"
                 android:textColor="@color/pink_soft"
                 android:textSize="14sp" />
         </LinearLayout>
 
-        <!-- Primary Action Button -->
+        <!-- Home Options -->
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_create"
+            android:id="@+id/btn_story_writing"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
+            android:layout_height="60dp"
             android:layout_marginTop="28dp"
-            android:text="@string/btn_create"
+            android:text="@string/btn_story_writing"
             android:textColor="@color/white"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -62,56 +62,55 @@
             app:cornerRadius="16dp"
             app:icon="@drawable/ic_create"
             app:iconGravity="textStart"
-            app:iconPadding="10dp"
+            app:iconPadding="12dp"
             app:iconTint="@color/white" />
 
-        <!-- Secondary Action Buttons -->
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_explore"
+            android:id="@+id/btn_vocabulary"
             style="@style/Widget.Material3.Button.TonalButton"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
+            android:layout_height="60dp"
             android:layout_marginTop="14dp"
-            android:text="@string/btn_explore"
+            android:text="@string/btn_vocabulary"
             android:textColor="@color/purple_dark"
             android:textSize="16sp"
             app:backgroundTint="@color/purple_light"
             app:cornerRadius="16dp"
             app:icon="@drawable/ic_explore"
             app:iconGravity="textStart"
-            app:iconPadding="10dp"
+            app:iconPadding="12dp"
             app:iconTint="@color/purple_primary" />
 
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_saved"
+            android:id="@+id/btn_grammar"
             style="@style/Widget.Material3.Button.TonalButton"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
+            android:layout_height="60dp"
             android:layout_marginTop="14dp"
-            android:text="@string/btn_saved"
+            android:text="@string/btn_grammar"
             android:textColor="@color/pink_accent"
             android:textSize="16sp"
             app:backgroundTint="@color/pink_soft"
             app:cornerRadius="16dp"
-            app:icon="@drawable/ic_saved"
+            app:icon="@drawable/ic_grammar"
             app:iconGravity="textStart"
-            app:iconPadding="10dp"
+            app:iconPadding="12dp"
             app:iconTint="@color/pink_accent" />
 
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_settings"
+            android:id="@+id/btn_communication"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
+            android:layout_height="60dp"
             android:layout_marginTop="14dp"
-            android:text="@string/btn_settings"
+            android:text="@string/btn_communication"
             android:textColor="@color/purple_primary"
             android:textSize="16sp"
             app:backgroundTint="@color/white"
             app:cornerRadius="16dp"
-            app:icon="@drawable/ic_settings"
+            app:icon="@drawable/ic_communication"
             app:iconGravity="textStart"
-            app:iconPadding="10dp"
+            app:iconPadding="12dp"
             app:iconTint="@color/purple_primary"
             app:strokeColor="@color/purple_primary"
             app:strokeWidth="1.5dp" />

@@ -14,22 +14,22 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        MaterialButton createButton = findViewById(R.id.btn_create);
-        MaterialButton exploreButton = findViewById(R.id.btn_explore);
-        MaterialButton savedButton = findViewById(R.id.btn_saved);
-        MaterialButton settingsButton = findViewById(R.id.btn_settings);
+        MaterialButton storyWritingButton = findViewById(R.id.btn_story_writing);
+        MaterialButton vocabularyButton = findViewById(R.id.btn_vocabulary);
+        MaterialButton grammarButton = findViewById(R.id.btn_grammar);
+        MaterialButton communicationButton = findViewById(R.id.btn_communication);
 
-        createButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_create, Toast.LENGTH_SHORT).show()
+        storyWritingButton.setOnClickListener(v ->
+                Toast.makeText(this, R.string.toast_story_writing, Toast.LENGTH_SHORT).show()
         );
-        exploreButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_explore, Toast.LENGTH_SHORT).show()
+        vocabularyButton.setOnClickListener(v ->
+                Toast.makeText(this, R.string.toast_vocabulary, Toast.LENGTH_SHORT).show()
         );
-        savedButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_saved, Toast.LENGTH_SHORT).show()
+        grammarButton.setOnClickListener(v ->
+                Toast.makeText(this, R.string.toast_grammar, Toast.LENGTH_SHORT).show()
         );
-        settingsButton.setOnClickListener(v ->
-                Toast.makeText(this, R.string.toast_settings, Toast.LENGTH_SHORT).show()
+        communicationButton.setOnClickListener(v ->
+                Toast.makeText(this, R.string.toast_communication, Toast.LENGTH_SHORT).show()
         );
     }
 }
